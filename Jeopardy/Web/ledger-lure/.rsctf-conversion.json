@@ -17,14 +17,20 @@
   "converter_version": "1.1.0",
   "generated_files": {
     "challenge.yaml": "685f35657836b124127253dc914c061526bf1825d156ed7e97fe4cec24a8fa09",
-    "dist/ledger-lure-source.zip": "daefb230addb6d65bc76be76f340b787ad25a543f501451c4b88a92ab97e06d4",
+    "dist/Dockerfile": "311e78f5e81a327f697210fd41fc089adf37da76d12ac0636b2b0f6155127c86",
+    "dist/PLAYER.md": "434dc7eb4de8c56d821bd3077a22ce35c7004ee1186f644caf8544ce55ae9851",
+    "dist/challenge/app.py": "b10770fe8f288a3f35a11bc87661a2c1ad26878c4d8e0eec862daab443bdcc41",
+    "dist/challenge/requirements.txt": "74e0889c64a1bbc02b42704144a2fcbbb53c7fa54b5c11561a89db3d2c6cf043",
     "src/Dockerfile": "311e78f5e81a327f697210fd41fc089adf37da76d12ac0636b2b0f6155127c86",
     "src/challenge/app.py": "b10770fe8f288a3f35a11bc87661a2c1ad26878c4d8e0eec862daab443bdcc41",
     "src/challenge/requirements.txt": "74e0889c64a1bbc02b42704144a2fcbbb53c7fa54b5c11561a89db3d2c6cf043"
   },
   "input_files": {
     "metadata/challenge.yml": "a632a9a73d5e9282f7344e5fc18f4f761ea57e20a8bb47ba0e358cd4b910770e",
-    "provide/ledger-lure-source.zip": "daefb230addb6d65bc76be76f340b787ad25a543f501451c4b88a92ab97e06d4",
+    "provide/Dockerfile": "311e78f5e81a327f697210fd41fc089adf37da76d12ac0636b2b0f6155127c86",
+    "provide/PLAYER.md": "434dc7eb4de8c56d821bd3077a22ce35c7004ee1186f644caf8544ce55ae9851",
+    "provide/challenge/app.py": "b10770fe8f288a3f35a11bc87661a2c1ad26878c4d8e0eec862daab443bdcc41",
+    "provide/challenge/requirements.txt": "74e0889c64a1bbc02b42704144a2fcbbb53c7fa54b5c11561a89db3d2c6cf043",
     "runtime/Dockerfile": "311e78f5e81a327f697210fd41fc089adf37da76d12ac0636b2b0f6155127c86",
     "runtime/challenge/app.py": "b10770fe8f288a3f35a11bc87661a2c1ad26878c4d8e0eec862daab443bdcc41",
     "runtime/challenge/requirements.txt": "74e0889c64a1bbc02b42704144a2fcbbb53c7fa54b5c11561a89db3d2c6cf043"
