@@ -1,0 +1,18 @@
+name: "Static Mirage"
+author: "dimasma0305"
+description: |-
+  Northstar Range publishes profile cards through a small caching edge. A reviewer sees a different card than the author, even though both opened the same link. You are the range assessor, and you must turn that discrepancy into proof of impact; succeed and the cache rules are corrected, fail and the shared edge stays in service.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "Compare the cache key with the identity-dependent content stored under that key."
+flagTemplate: "RSCTF{static_mirage_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 1024
+  cpuCount: 2
+  exposePort: 1337

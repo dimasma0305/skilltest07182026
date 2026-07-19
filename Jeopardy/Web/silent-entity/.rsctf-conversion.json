@@ -1,0 +1,37 @@
+{
+  "choices": {
+    "category": "Web",
+    "cpu_count": 1,
+    "expose_port": 1337,
+    "flag_strategy": "explicit-dynamic-template",
+    "handout": "provided",
+    "memory_limit": 256,
+    "min_score_rate": 0.25,
+    "score_difficulty": 5.0,
+    "shared_container": false,
+    "slug": "silent-entity",
+    "submission_limit": 0,
+    "type": "DynamicContainer"
+  },
+  "converter": "source-to-rsctf",
+  "converter_version": "1.1.0",
+  "generated_files": {
+    "challenge.yaml": "dc6fcb21a27e9d0de5ec9de5526d144e9ee55f4db5cdd826a708813611234615",
+    "dist/silent-entity-source.zip": "c4bc73bb1e2f910cbe8a6ef7c58c6b1be1fb64e5625cbea139e17c03e3379fcc",
+    "src/Dockerfile": "81f5ba4e2fb3d473f44a759119367fdf04dc7dd2c44967247d37d33f145da882",
+    "src/challenge/app.py": "69a7d9fc0b41865ee87b9c417d4e72931d2f7e35dda444ce7fce9247c76d97b0",
+    "src/challenge/entrypoint.sh": "eeb036db397eb0fad6ede18822eb0a4d06a846cc5162aa52e900fe64a9a5a3d0",
+    "src/challenge/requirements.txt": "dcc82cc3d7111124612e9186c3073c9327e199b4fd26424ff006bfc243c36e75"
+  },
+  "input_files": {
+    "metadata/challenge.yml": "26b4381991546814f134dad96854c4692a737565780da81960abaeaaf328f027",
+    "provide/silent-entity-source.zip": "c4bc73bb1e2f910cbe8a6ef7c58c6b1be1fb64e5625cbea139e17c03e3379fcc",
+    "runtime/Dockerfile": "81f5ba4e2fb3d473f44a759119367fdf04dc7dd2c44967247d37d33f145da882",
+    "runtime/challenge/app.py": "69a7d9fc0b41865ee87b9c417d4e72931d2f7e35dda444ce7fce9247c76d97b0",
+    "runtime/challenge/entrypoint.sh": "eeb036db397eb0fad6ede18822eb0a4d06a846cc5162aa52e900fe64a9a5a3d0",
+    "runtime/challenge/requirements.txt": "dcc82cc3d7111124612e9186c3073c9327e199b4fd26424ff006bfc243c36e75"
+  },
+  "schema": 2,
+  "source_difficulty": "Medium",
+  "source_objective_sha256": "e53b09474f2b0385ef7fbd473106718b2f6a40b31484c784b4c79d429f80a788"
+}

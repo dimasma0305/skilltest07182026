@@ -1,0 +1,18 @@
+name: "Schema Stitch"
+author: "dimasma0305"
+description: |-
+  Northstar Range runs a parcel search console for API training. A trainee has reported that one search result contains fields the console never requested. You are the range assessor, and you must recover the restricted parcel note before the console is reset; succeed and the query builder is replaced, fail and the faulty lesson ships unchanged.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "Inspect how the search term becomes part of the compiled GraphQL operation."
+flagTemplate: "RSCTF{schema_stitch_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 256
+  cpuCount: 1
+  exposePort: 1337

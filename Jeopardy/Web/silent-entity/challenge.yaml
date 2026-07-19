@@ -1,0 +1,18 @@
+name: "Silent Entity"
+author: "dimasma0305"
+description: |-
+  Northstar Range accepts machine inventory manifests from isolated classrooms. One upload completes without returning any parsed data, yet a collector records an unexpected lookup seconds later. You are the range assessor, and you must use that side channel to recover the sealed manifest value; succeed and external entities are disabled, fail and the parser remains in the next lab image.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "Follow both the parser entity settings and the custom network resolver."
+flagTemplate: "RSCTF{silent_entity_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 256
+  cpuCount: 1
+  exposePort: 1337

@@ -1,0 +1,18 @@
+name: "Socket Split"
+author: "dimasma0305"
+description: |-
+  Northstar Range uses Socket Split to reserve relay capacity for live exercises. The dispatch desk closed with its credit ledger out of step with the booking queue, and the next class is waiting on a priority recovery slot. You are the range assessor, and you must recover the dispatch proof before the queue reopens. If you succeed, the desk can reconcile the class. If you fail, the exercise starts without recovery capacity.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "Compare account state after concurrent orders that use distinct request IDs."
+flagTemplate: "RSCTF{socket_split_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 256
+  cpuCount: 2
+  exposePort: 1337

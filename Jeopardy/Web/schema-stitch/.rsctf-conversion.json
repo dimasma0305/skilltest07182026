@@ -1,0 +1,35 @@
+{
+  "choices": {
+    "category": "Web",
+    "cpu_count": 1,
+    "expose_port": 1337,
+    "flag_strategy": "explicit-dynamic-template",
+    "handout": "provided",
+    "memory_limit": 256,
+    "min_score_rate": 0.25,
+    "score_difficulty": 5.0,
+    "shared_container": false,
+    "slug": "schema-stitch",
+    "submission_limit": 0,
+    "type": "DynamicContainer"
+  },
+  "converter": "source-to-rsctf",
+  "converter_version": "1.1.0",
+  "generated_files": {
+    "challenge.yaml": "8ccfaeeb4aa7569fb4110aae2c536a5540706f802268447e6bfd24d3465d1c12",
+    "dist/schema-stitch-source.zip": "2b0bd65076cb8a9f83350427bce49e3f3d1fd28640d0e09c32e772dd561a11de",
+    "src/Dockerfile": "fd789c130d932239efcdd322bde3726034a259caf268421198169c9f7d80a384",
+    "src/challenge/app.py": "d526026c1ba9b76296d65275b8851634fe2b7ebdd2f54300ed2adbbedd26c13f",
+    "src/challenge/requirements.txt": "f15d953f3f69a703c88c9257689b7371415fe081e8331deac1f091ccef841183"
+  },
+  "input_files": {
+    "metadata/challenge.yml": "88408a5021ef0820701d311bc977bf6bbcd1aaf442d389fcad78d238e3c1720e",
+    "provide/schema-stitch-source.zip": "2b0bd65076cb8a9f83350427bce49e3f3d1fd28640d0e09c32e772dd561a11de",
+    "runtime/Dockerfile": "fd789c130d932239efcdd322bde3726034a259caf268421198169c9f7d80a384",
+    "runtime/challenge/app.py": "d526026c1ba9b76296d65275b8851634fe2b7ebdd2f54300ed2adbbedd26c13f",
+    "runtime/challenge/requirements.txt": "f15d953f3f69a703c88c9257689b7371415fe081e8331deac1f091ccef841183"
+  },
+  "schema": 2,
+  "source_difficulty": "Easy",
+  "source_objective_sha256": "1b13a0acbef43c50092df89b0c0c9cb53b64e6c56d156216b93114c5fac913ad"
+}

@@ -1,0 +1,18 @@
+name: "Ledger Lure"
+author: "dimasma0305"
+description: |-
+  Northstar Range uses a reimbursement desk to teach staff how browser trust can fail. An approver is clearing a queue from a shared workstation while an untrusted claim waits for review. You are the range assessor, and you must make the approval workflow expose its sealed receipt; succeed and the desk is fixed, fail and the bad workflow becomes the class example.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "Trace how the automated reviewer interprets forms from an attacker-controlled page."
+flagTemplate: "RSCTF{ledger_lure_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 256
+  cpuCount: 1
+  exposePort: 1337

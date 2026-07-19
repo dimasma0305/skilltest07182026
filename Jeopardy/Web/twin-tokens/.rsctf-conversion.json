@@ -1,0 +1,39 @@
+{
+  "choices": {
+    "category": "Web",
+    "cpu_count": 1,
+    "expose_port": 1337,
+    "flag_strategy": "explicit-dynamic-template",
+    "handout": "provided",
+    "memory_limit": 512,
+    "min_score_rate": 0.25,
+    "score_difficulty": 5.0,
+    "shared_container": false,
+    "slug": "twin-tokens",
+    "submission_limit": 0,
+    "type": "DynamicContainer"
+  },
+  "converter": "source-to-rsctf",
+  "converter_version": "1.1.0",
+  "generated_files": {
+    "challenge.yaml": "9d5b2730a49a7e50a2951d37ec21a73ec220610c1711b7f3e486e9f5320905c1",
+    "dist/twin-tokens-source.zip": "21df02d3293203dbbb5adfa46d67ecdf2e76b9d280656944e76e36bb0e65f64b",
+    "src/Dockerfile": "decd98e8795d6dda3126efb40b6d01c1a8dd840b96a0d8df66a1a52f650aad9c",
+    "src/challenge/ArchiveJob.java": "87c057438b11a068ecfff1e7c7d311ff6c3e06c13e71809c2be95c633f74fcf8",
+    "src/challenge/Worker.java": "7166ffdba382375f9e3aa220d44d65b2cd7e118e65edb3ec4928698f79cadabc",
+    "src/challenge/entrypoint.sh": "e69c899ea9058eb8a0f3022f587e4cac2d51231bec543ff11181190be3b40944",
+    "src/challenge/index.php": "407c226473bf020a7b3a81a8a4cc4f86959f2d376f9f9b71015ba0384137e36b"
+  },
+  "input_files": {
+    "metadata/challenge.yml": "978cda4f11284ec5ae3638678d8d4bcd14ff5bbe5fee7de8bb877b87454ed567",
+    "provide/twin-tokens-source.zip": "21df02d3293203dbbb5adfa46d67ecdf2e76b9d280656944e76e36bb0e65f64b",
+    "runtime/Dockerfile": "decd98e8795d6dda3126efb40b6d01c1a8dd840b96a0d8df66a1a52f650aad9c",
+    "runtime/challenge/ArchiveJob.java": "87c057438b11a068ecfff1e7c7d311ff6c3e06c13e71809c2be95c633f74fcf8",
+    "runtime/challenge/Worker.java": "7166ffdba382375f9e3aa220d44d65b2cd7e118e65edb3ec4928698f79cadabc",
+    "runtime/challenge/entrypoint.sh": "e69c899ea9058eb8a0f3022f587e4cac2d51231bec543ff11181190be3b40944",
+    "runtime/challenge/index.php": "407c226473bf020a7b3a81a8a4cc4f86959f2d376f9f9b71015ba0384137e36b"
+  },
+  "schema": 2,
+  "source_difficulty": "Medium",
+  "source_objective_sha256": "f73e61ee34b9a8f315b882dc43e609ca90a169175747cdd57872b046045e74f9"
+}

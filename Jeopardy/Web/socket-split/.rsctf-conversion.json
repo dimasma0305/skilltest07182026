@@ -1,0 +1,37 @@
+{
+  "choices": {
+    "category": "Web",
+    "cpu_count": 2,
+    "expose_port": 1337,
+    "flag_strategy": "explicit-dynamic-template",
+    "handout": "provided",
+    "memory_limit": 256,
+    "min_score_rate": 0.25,
+    "score_difficulty": 5.0,
+    "shared_container": false,
+    "slug": "socket-split",
+    "submission_limit": 0,
+    "type": "DynamicContainer"
+  },
+  "converter": "source-to-rsctf",
+  "converter_version": "1.1.0",
+  "generated_files": {
+    "challenge.yaml": "37f5657105832a39689206ebc437ff7edc3d7a40daaa3e5ba1eb4b6019d61056",
+    "dist/socket-split-source.zip": "bc6cfe5688432430b4f4e3b7012a7ff1b9b1b513550a86c0d891d12630bf2e49",
+    "src/Dockerfile": "21a833ca9608c9ca88772c3a9ec222ad13a3f1153bb9fdcaea4a7af9302699c7",
+    "src/challenge/go.mod": "bb2af974dc5c41b68fcd85fedfcf15d824299cf85278650e8108ba95461a155f",
+    "src/challenge/go.sum": "1737d5523b7264df09b253e86e29f96af295a7bd18e0aaa4373c6099317e065f",
+    "src/challenge/main.go": "de7036cbee26983f01795857a0b170c96e1528b5b22c788b7078d16e8bb83991"
+  },
+  "input_files": {
+    "metadata/challenge.yml": "63848dfc760f14bdf46f899ebe1fd03c872665fd4e4ae649e4666c0d7b4796a1",
+    "provide/socket-split-source.zip": "bc6cfe5688432430b4f4e3b7012a7ff1b9b1b513550a86c0d891d12630bf2e49",
+    "runtime/Dockerfile": "21a833ca9608c9ca88772c3a9ec222ad13a3f1153bb9fdcaea4a7af9302699c7",
+    "runtime/challenge/go.mod": "bb2af974dc5c41b68fcd85fedfcf15d824299cf85278650e8108ba95461a155f",
+    "runtime/challenge/go.sum": "1737d5523b7264df09b253e86e29f96af295a7bd18e0aaa4373c6099317e065f",
+    "runtime/challenge/main.go": "de7036cbee26983f01795857a0b170c96e1528b5b22c788b7078d16e8bb83991"
+  },
+  "schema": 2,
+  "source_difficulty": "Easy",
+  "source_objective_sha256": "c3d4e3989b9110b9373b2aa80857e5be96c15e73aa648f66be4473b519f14134"
+}

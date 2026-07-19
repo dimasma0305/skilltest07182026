@@ -1,0 +1,35 @@
+{
+  "choices": {
+    "category": "Web",
+    "cpu_count": 1,
+    "expose_port": 1337,
+    "flag_strategy": "explicit-dynamic-template",
+    "handout": "provided",
+    "memory_limit": 512,
+    "min_score_rate": 0.25,
+    "score_difficulty": 5.0,
+    "shared_container": false,
+    "slug": "patch-notes",
+    "submission_limit": 0,
+    "type": "DynamicContainer"
+  },
+  "converter": "source-to-rsctf",
+  "converter_version": "1.1.0",
+  "generated_files": {
+    "challenge.yaml": "427ce88dd19017bb18358395b33c7ed459c3932e5aa7a80ed56ccc1c881b3261",
+    "dist/patch-notes-source.zip": "45a62f9723d46071398b9576015b0dc7878687283ccf0ba6cdc0f937b6acf5d6",
+    "src/Dockerfile": "b5888fdd14e858ee0ca0c6d44c754d6d59127c37399f3f2c6688b08b46111d70",
+    "src/challenge/PatchNotes.csproj": "9b948c5bb688a30ff52d6c6d15fee8903d4df3dc7f966d55dec75a02cbfd147f",
+    "src/challenge/Program.cs": "6c4369fd79d94529cf8f74f4d8c5fffb09585e36e1ccf20b524a54880a100a15"
+  },
+  "input_files": {
+    "metadata/challenge.yml": "8d599f1b7dcc83a7332881cbdc66da3a866c950e170ad2545530c7be806ba6be",
+    "provide/patch-notes-source.zip": "45a62f9723d46071398b9576015b0dc7878687283ccf0ba6cdc0f937b6acf5d6",
+    "runtime/Dockerfile": "b5888fdd14e858ee0ca0c6d44c754d6d59127c37399f3f2c6688b08b46111d70",
+    "runtime/challenge/PatchNotes.csproj": "9b948c5bb688a30ff52d6c6d15fee8903d4df3dc7f966d55dec75a02cbfd147f",
+    "runtime/challenge/Program.cs": "6c4369fd79d94529cf8f74f4d8c5fffb09585e36e1ccf20b524a54880a100a15"
+  },
+  "schema": 2,
+  "source_difficulty": "Medium",
+  "source_objective_sha256": "9ef7d69472f5568cad33e4af73f11fa9ddcf30d183e894ee63657193c5616948"
+}

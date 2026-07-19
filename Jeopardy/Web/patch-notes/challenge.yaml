@@ -1,0 +1,18 @@
+name: "Patch Notes"
+author: "dimasma0305"
+description: |-
+  Northstar Range is a training network that mirrors the software used by small operations teams. A dependency audit has stalled because the inventory portal returns results nobody can explain. You are the range assessor, and you must recover the hidden audit record before the review window closes; succeed and the unsafe component is retired, fail and it reaches the next exercise group.
+type: DynamicContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+submissionLimit: 0
+disableBloodBonus: false
+hints:
+  - "The dynamic filter and projection paths do not expose the same object surface."
+flagTemplate: "RSCTF{patch_notes_[TEAM_HASH]}"
+provide: dist
+container:
+  memoryLimit: 512
+  cpuCount: 1
+  exposePort: 1337
